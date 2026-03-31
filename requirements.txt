@@ -1,0 +1,12 @@
+# GitHub API & Auth
+PyGithub==2.2.0
+python-dotenv==1.0.1
+
+# Git manipulation (for Step 1.2)
+GitPython==3.1.42
+
+# Data Validation (for Step 1.4)
+pydantic==2.6.3
+
+# CLI UX (Optional but highly recommended for looking professional)
+tqdm==4.66.2
